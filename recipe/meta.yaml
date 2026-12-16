@@ -3,7 +3,7 @@
 
 package:
   name: r-tplyr
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: b9be590c8695f615160d8c6ee88b2a42657c6450c5214c6e89713ea2a6935a24
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
